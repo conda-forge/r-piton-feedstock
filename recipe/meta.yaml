@@ -3,7 +3,7 @@
 
 package:
   name: r-piton
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3f705d10c20e7c9e9ac82f54e02cf251a04a66db17303a6087a8a162a16b7f33
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
